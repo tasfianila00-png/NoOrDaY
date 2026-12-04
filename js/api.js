@@ -1,4 +1,3 @@
-
 const API_URL = "https://dummyjson.com/todos?limit=10";
 export async function getTasks() {
     const response = await fetch(API_URL);
